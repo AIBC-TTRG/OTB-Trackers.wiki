@@ -83,7 +83,7 @@ Conclusion:
 
      在if条件语句里加入：fid1=fopen('/home/zcl/CT_MATLAB/CT_code_v0/result/skating.txt'%存储输出结果的txt文件的路径,'w'); 
      在循环语句里加入：count=fprintf(fid1,' %f \n',initstate); 
-      此时输出的数据为列向量的形式：
+      此时输出的数据为列向量的形式，如图：
 
 ![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/CT_Matlab/img/answer7.png)
 
@@ -106,6 +106,7 @@ Conclusion:
             end
         end
      fprintf(fp,'\n'); 
-   此时输出的数据为列向量的形式：
+     此时输出的数据为行向量的形式，如图：
+
 ![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/CT_Matlab/img/answer8.png)
 
