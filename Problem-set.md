@@ -77,6 +77,33 @@ Conclusion:
        count=fprintf(fid1,' %f \n',initstate); 
 
 ### **Issue 8（CT）:**
+**Question:如何把动态图像的所有帧的数据以列向量的形式输出**
 
+Conclusion:
 
-     
+     在if条件语句里加入：fid1=fopen('/home/zcl/CT_MATLAB/CT_code_v0/result/skating.txt'%存储输出结果的txt文件的路径,'w'); 
+     在循环语句里加入：count=fprintf(fid1,' %f \n',initstate); 
+      此时输出的数据为列向量的形式：
+
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/CT_Matlab/img/answer7.png)
+
+### **Issue 9（CT）:**
+**Question:如何把动态图像的所有帧的数据以行向量的形式输出**
+
+Conclusion:
+
+     条件语句中加入程序 ：
+       fp = fopen(filess,'wt');
+         fprintf(fp, '%10d', initstate);
+      fprintf(fp,'\n');
+    循环语句中加入程序：
+        [b1 b2]=size(initstate);
+    % fprintf(fp,'%10d',i);
+    %  fprintf(fp,'%10d',' ');
+        for k = 1:b1
+            for l = 1:b2
+                fprintf(fp, '%10d', initstate(k,l));
+            end
+        end
+     fprintf(fp,'\n'); 
+
