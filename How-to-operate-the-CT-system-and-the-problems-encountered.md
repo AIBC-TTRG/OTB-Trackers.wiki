@@ -1,4 +1,4 @@
-Envoiroment:
+### Envoiroment:
 
 (1).System:Ubuntu system
 
@@ -7,7 +7,7 @@ Envoiroment:
 (3).Language:matlab language,assemble language,C language
 
 
-Procedures:
+### Procedures:
 
 `(1).Open matlab;`
 
@@ -29,4 +29,4 @@ Procedures:
 
 4.“ftrparams.maxNumRect” is the maximum number of nonzero entries at each row of the random matrix. The parameter can be set 4 or 6. If the appearance of the object varies much, 6 should be used to contain more discriminative features.
 
-  That's how the operating system works. Problems encountered during operation in a problem set folder.
+> That's how the operating system works. Problems encountered during operation in a problem set folder.
