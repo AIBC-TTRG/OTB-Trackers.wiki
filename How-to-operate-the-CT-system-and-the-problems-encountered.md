@@ -1,4 +1,5 @@
 Envoiroment:
+
 (1).System:Ubuntu system
 
 (2).Software:MATLAB R2016b 
@@ -13,7 +14,8 @@ Procedures:
 
 `(3).Put the video sequences into file ‘/home/zcl/CT_MATLAB/CT_code_v0/data2/Walking’;`
 
-`(4).Initialize the position in the first frame in ‘\data2\Walking\groundtruth_rect.txt’; The setup has the format [x y width height] where “x,y ” are the coordinate of left top point of the rectangle.`
+`(4).Initialize the position in the first frame in ‘\data2\Walking\groundtruth_rect.txt’;
+ The setup has the format [x y width height] where “x,y ” are the coordinate of left top point of the rectangle.`
 
 `(5).run “Runtracker.m”`
 
