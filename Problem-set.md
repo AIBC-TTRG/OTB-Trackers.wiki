@@ -106,4 +106,6 @@ Conclusion:
             end
         end
      fprintf(fp,'\n'); 
+   此时输出的数据为列向量的形式：
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/CT_Matlab/img/answer8.png)
 
