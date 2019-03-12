@@ -70,9 +70,11 @@ Conclusion:
 
 Conclusion:
 
-   加入下面的程序代码： 
-          fid1=fopen('/home/zcl/CT_MATLAB/CT_code_v0/result/skating.txt'%存储输出结果的txt文件的路径,'w');                                
-          count=fprintf(fid1,' %f \n',initstate); 
+      加入下面的程序代码： 
+
+       fid1=fopen('/home/zcl/CT_MATLAB/CT_code_v0/result/skating.txt'%存储输出结果的txt文件的路径,'w');
+                                
+       count=fprintf(fid1,' %f \n',initstate); 
 
 
 
