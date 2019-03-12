@@ -31,5 +31,50 @@ Conclusion:
 ![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/CT_Matlab/img/isuue2.png)
 
 Reason:
+     
+     引用矩阵元素超过界限了。比如矩阵A是4*4的，却引用了A(4,5)。
+
+Conclusion:
+
+     点击错误行的img_dir，往前找到相同的img_dir，并进行修改路径，路径是图片所处位置的路径。
+
+### **Issue 4（CT）:**
+**IndexError:Invalid file identifier. Use fopen to generate a valid file identifier.**
+
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/CT_Matlab/img/issue3.png)
+
+Reason:
+
+     执行的命令打开的文件无效。
+
+Conclusion:
+
+     输出需要写入的文件的路径错误，寻找到最终文件的路径，此路径是存储输出结果文件的路径。
+
+### **Issue 5（CT）:**
+**Question:如何测试一个数据的内容**
+
+Conclusion:
+
+     加入语句：disp(需要测试的内容相对应的变量)
+
+### **Issue 6（CT）:**
+**Question:如何测试出全部的数据内容**
+
+Conclusion:
+
+     加入语句：disp(代表全部测试内容的变量)
+
+### **Issue 7（CT）:**
+**Question:如何把数据输出到txt文件(此时只输出最后一帧的数据)**
+
+Conclusion:
+
+   加入下面的程序代码： 
+          fid1=fopen('/home/zcl/CT_MATLAB/CT_code_v0/result/skating.txt'%存储输出结果的txt文件的路径,'w');                                
+          count=fprintf(fid1,' %f \n',initstate); 
+
+
+
 
      
