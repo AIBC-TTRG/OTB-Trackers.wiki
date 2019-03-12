@@ -14,6 +14,7 @@ Conclusion:
 
 ### **Issue 2（CT）:**
 **IndexError:Unable to read file '*'. No such file or directory.**
+
 ![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/CT_Matlab/img/issue1.png)
 
 Reason:
@@ -22,8 +23,13 @@ Reason:
 
 Conclusion:
 
-     load这里需要输入数据集的正确的路径。
+     load这里需要输入数据集文件的正确的路径。
 
 ### **Issue 3（CT）:**
 **IndexError:Index exceeds matrix dimensions.**
+
 ![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/CT_Matlab/img/isuue2.png)
+
+Reason:
+
+     
