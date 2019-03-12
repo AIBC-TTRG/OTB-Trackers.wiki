@@ -4,7 +4,7 @@
 
 Reason:
 
-      矩阵的索引必须是整形而不是bool类型，由于python的版本问题导致相关代码写法不一样。
+     矩阵的索引必须是整形而不是bool类型，由于python的版本问题导致相关代码写法不一样。
 
 Conclusion: 
 
@@ -18,3 +18,12 @@ Conclusion:
 
 Reason:
  
+     没有找到相关的文件，或者是文件的路径出错。
+
+Conclusion:
+
+     load这里需要输入数据集的正确的路径。
+
+### **Issue 3（CT）:**
+**IndexError:Index exceeds matrix dimensions.**
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/CT_Matlab/img/isuue2.png)
