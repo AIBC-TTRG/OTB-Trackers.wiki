@@ -6,15 +6,16 @@ Envoiroment:
               
 (3).Language:matlab language,assemble language,C language
 
+
 Procedures:
 
 `(1).Open matlab;`
 
 `(2).Add the path of project;`
 
-`(3).Put the video sequences into file ‘/home/zcl/CT_MATLAB/CT_code_v0/data2/Walking’;`
+`(3).Put the video sequences into file “/home/zcl/CT_MATLAB/CT_code_v0/data2/Walking”;`
 
-`(4).Initialize the position in the first frame in ‘\data2\Walking\groundtruth_rect.txt’;
+`(4).Initialize the position in the first frame in “\data2\Walking\groundtruth_rect.txt”;
  The setup has the format [x y width height] where “x,y ” are the coordinate of left top point of the rectangle.`
 
 `(5).run “Runtracker.m”`
