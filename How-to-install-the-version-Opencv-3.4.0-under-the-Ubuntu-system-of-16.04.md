@@ -12,5 +12,15 @@
 
 5.安装完cmake之后逐一执行以下命令 ,创建编译文件夹build，不创建的会提示（如下图） 
 
- 命令1： mkdir my_build_dir 
- 命令2: cd my_build_dir
+     命令1： mkdir my_build_dir 
+     命令2: cd my_build_dir
+
+6.执行以下命令进行cmake一下。
+
+     命令：cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local ..
+
+**注意：如果已经在新的文件夹中编译，但是还会出现之前的报错，把cmakecache.txt删了再编译就可**
+
+
+
+
