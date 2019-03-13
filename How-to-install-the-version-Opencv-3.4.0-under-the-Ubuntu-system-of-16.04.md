@@ -11,6 +11,7 @@
      命令2：sudo apt-get install build-essential libgtk2.0-dev libavcodec-dev libavformat-dev libjpeg.dev libtiff4.dev libswscale-dev libjasper-dev
 
 5.安装完cmake之后逐一执行以下命令 ,创建编译文件夹build，不创建的会提示（如下图） 
+![](https://github.com/AIBC-TTRG/Environment-Configuration/blob/master/img/opencv5.png)
 
      命令1： mkdir my_build_dir 
      命令2: cd my_build_dir
@@ -21,7 +22,57 @@
 
 **注意：如果已经在新的文件夹中编译，但是还会出现之前的报错，把cmakecache.txt删了再编译就可**
 
+期间可能会下载一个东西，等待一会儿就可以（如下图）
+ 
+![](https://github.com/AIBC-TTRG/Environment-Configuration/blob/master/img/opencv6.png)
 
+7.执行以下命令，开始进行漫长的编译过程
+
+     命令：sudo make
+
+编译过程如图
+
+![](https://github.com/AIBC-TTRG/Environment-Configuration/blob/master/img/opencv7.png)
+
+8.执行以下命令。
+
+     命令：sudo make install
+
+过程如图：
+
+![](https://github.com/AIBC-TTRG/Environment-Configuration/blob/master/img/opencv8.png)
+
+9.上面的命令执行完毕后OpenCV编译过程就结束了，接下来配置一些OpenCV的编译环境，先把OpenCV的库添加到路径，从而可以让系统找到。
+
+     命令:sudo gedit /etc/ld.so.conf.d/opencv.conf
+
+执行此命令后打开的可能是一个空白的文件，不用管，只需要在文件末尾添加
+
+     /usr/local/lib 
+
+出现的文件如下图：
+
+![](https://github.com/AIBC-TTRG/Environment-Configuration/blob/master/img/opencv9.png)
+
+10.执行以下的命令，使刚才的配置路径生效
+
+     命令：sudo ldconfig 
+
+这个时候可能会提示错误如下图所示：
+
+![](https://github.com/AIBC-TTRG/Environment-Configuration/blob/master/img/opencv10.png)
+
+sbin/ldconfig.real: /usr/lib/nvidia-375/libEGL.so.1 不是符号连接 
+
+/sbin/ldconfig.real: /usr/lib32/nvidia-375/libEGL.so.1 不是符号连接 
+
+出现这个错误可能是由于系统BUG所致
+
+     只需要分别输入上面图下部分的四行命令就可解决 
+     命令1： sudo mv /usr/lib/nvidia-375/libEGL.so.1 /usr/lib/nvidia-375/libEGL.so.1.org 
+     命令2： sudo mv /usr/lib32/nvidia-375/libEGL.so.1 /usr/lib32/nvidia-375/libEGL.so.1.org 
+     命令3： sudo ln -s /usr/lib/nvidia-375/libEGL.so.375.39 /usr/lib/nvidia-375/libEGL.so.1 
+     命令4： sudo ln -s /usr/lib32/nvidia-375/libEGL.so.375.39 /usr/lib32/nvidia-375/libEGL.so.1
 
 
 
