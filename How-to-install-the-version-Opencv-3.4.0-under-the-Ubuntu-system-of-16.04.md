@@ -74,5 +74,28 @@ sbin/ldconfig.real: /usr/lib/nvidia-375/libEGL.so.1 不是符号连接
      命令3： sudo ln -s /usr/lib/nvidia-375/libEGL.so.375.39 /usr/lib/nvidia-375/libEGL.so.1 
      命令4： sudo ln -s /usr/lib32/nvidia-375/libEGL.so.375.39 /usr/lib32/nvidia-375/libEGL.so.1
 
+11.执行命令，配置bash
 
+     命令：sudo gedit /etc/bash.bashrc
 
+在最末尾添加下面的代码:
+     PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/usr/local/lib/pkgconfig 
+     export PKG_CONFIG_PATH 
+
+添加完成后并保存，然后执行如下命令使得配置生效
+
+     命令：source /etc/bash.bashrc 
+
+执行以下命令进行更新：
+
+     命令：sudo updatedb 
+
+至此，opencv的安装都已经完成，接下来用一个小程序测试一下是否安装成功。
+ 
+在opencv-3.4.0/smaples/cpp/example_cmake目录下找到 cd，在这里我们可以看到这个目录里官方已经给出了一个cmake的example我们可以拿来测试下， 按顺序执行以下命令。
+
+     命令1： cmake . 
+     命令2： make 
+     命令3：  ./opencv_example
+
+**命令执行完成后，即可看到打开了摄像头，在左上角有一个hello opencv ，表示配置成功。**
