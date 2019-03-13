@@ -90,8 +90,8 @@ sbin/ldconfig.real: /usr/lib/nvidia-375/libEGL.so.1 不是符号连接
 
      命令：sudo updatedb 
 
-至此，opencv的安装都已经完成，接下来用一个小程序测试一下是否安装成功。
- 
+**至此，opencv的安装都已经完成，接下来用一个小程序测试一下是否安装成功。**
+
 在opencv-3.4.0/smaples/cpp/example_cmake目录下找到 cd，在这里我们可以看到这个目录里官方已经给出了一个cmake的example我们可以拿来测试下， 按顺序执行以下命令。
 
      命令1： cmake . 
