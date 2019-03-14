@@ -110,3 +110,47 @@ Conclusion:
 
 ![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/CT_Matlab/img/answer8.png)
 
+### **Issue 10（KCF）:**
+
+**IndexError:运行的程序没有成功且没有报错。**
+
+Reason:
+
+    主程序的base_path的路径出错，识别不到视频序列。
+
+Conclusion:
+
+     修改路径为存储视频序列的文件夹的路径。
+
+### **Issue11(KCF):**
+
+**IndexError:No initial position or ground truth to load ("/home/zcl/KCF/sequence/bicycle/groundtruth_.txt.txt").**
+
+Reason:
+
+    视频加载的文件夹路径错误。
+
+Conclusion:
+
+    点击load_video_info的程序文件，找到视频文件的路径并修改。
+
+### **Issue12(KCF):**
+
+**Question: 如何把目标跟踪的跟踪框的坐标点的数据输出到命令框里**
+
+Conclusion:
+
+    找到定义跟踪器的变量，然后加入语句：disp(测试的变量)
+
+### **Issue13(KCF):**
+
+**Question:如何把目标跟踪的跟踪框的坐标点的数据和跟踪框的宽度以及跟读的数据输出到命令框里**
+
+Conclusion:
+
+    找到定义跟踪框可视化的位置，在加入语句：disp(测试的变量)，这样就把整个跟踪框的数据打印出来了。
+
+
+
+
+
