@@ -4,7 +4,7 @@
 
 (2).Software:MATLAB R2016b 
               
-(3).Language:matlab language,assemble language,C language
+(3).Language:matlab language
 
 
 ### Procedures:
