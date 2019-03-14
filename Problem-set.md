@@ -114,6 +114,8 @@ Conclusion:
 
 **IndexError:运行的程序没有成功且没有报错。**
 
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/KCF_Matlab/img/issue10.png)
+
 Reason:
 
     主程序的base_path的路径出错，识别不到视频序列。
@@ -125,6 +127,8 @@ Conclusion:
 ### **Issue11(KCF):**
 
 **IndexError:No initial position or ground truth to load ("/home/zcl/KCF/sequence/bicycle/groundtruth_.txt.txt").**
+
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/KCF_Matlab/img/issue11.png)
 
 Reason:
 
