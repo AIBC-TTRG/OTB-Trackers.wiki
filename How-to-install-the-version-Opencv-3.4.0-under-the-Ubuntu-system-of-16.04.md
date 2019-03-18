@@ -1,3 +1,5 @@
+Author: Zhu Chunli 
+
 ### 安装步骤如下：
 1.在官网下载opencv安装包，我安装的是3.4.0版本的opencv，其他版本的配置方法异曲同工。 官网的下载链接http://opencv.org/releases.html，选择sources版本.
 
