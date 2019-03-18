@@ -154,6 +154,51 @@ Conclusion:
 
     找到定义跟踪框可视化的位置，在加入语句：disp(测试的变量)，这样就把整个跟踪框的数据打印出来了。
 
+### **Issue14(BIT):**
+
+**IndexError:运行程序后没有任何的响应**
+
+Reason:
+
+     检查主程序的base_path和addpath的路径是否正确。
+
+Conclusion:
+
+     修改base_path的路径为存储视频序列的文件夹的路径，addpath的路径为BIT文件夹的路径。
+
+### **Issue15(BIT):**
+
+**IndexError:弹出如图所示的命令窗口**
+
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/BIT_Matlab/img/issue15.png)
+
+Conclusion:
+
+     需要输入命令窗口中的号码，按回车键即可。
+
+### **Issue16(BIT):**
+
+**IndexError:Invalid file identifier. Use fopen to generate a valid file identifier.**
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/BIT_Matlab/img/issue16.png)
+
+Reason:
+
+     找不到存储输出结果的文件。
+
+Conclusion:
+
+     先找到定义存储输出结果文件的程序，然后修改路径即可。
+
+### **Issue17(BIT):**
+
+**Question:如何把目标跟踪的跟踪框的坐标点的所有数据输出到命令框里**
+
+Conclusion:
+
+      找到定义跟踪框可视化的位置，再加入语句：disp(测试的变量)，这样就把整个跟踪框的数据打印到命令框里。
+      输出结果与源文件groundtruth_rect.txt的数据一致(输出部分结果如图)。
+
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/BIT_Matlab/img/issue17.png)
 
 
 
