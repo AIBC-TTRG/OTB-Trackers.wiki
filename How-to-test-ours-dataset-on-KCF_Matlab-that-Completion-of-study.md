@@ -1,3 +1,5 @@
+**Authro:** Zhu Chunli 
+
 **Introduction**
 
  `This MATLAB code implements a simple tracking pipeline based on the Kernelized Correlation Filter (KCF), and Dual      Correlation Filter (DCF).It is free for research use. If you find it useful, please acknowledge the paper above with a reference.` 
