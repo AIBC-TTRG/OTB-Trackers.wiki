@@ -200,6 +200,22 @@ Conclusion:
 
 ![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/BIT_Matlab/img/issue17.png)
 
+### **Issue17(BIT):**
+
+**Question:如何把目标跟踪的跟踪框的坐标点的所有数据输出到命令框里**
+
+Conclusion:
+
+      找到定义跟踪框可视化的位置，再加入语句：disp(测试的变量)，这样就把整个跟踪框的数据打印到命令框里。
+      输出结果与源文件groundtruth_rect.txt的数据一致(输出部分结果如图)。
+
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/BIT_Matlab/img/issue17.png)
+
+
+
+
+
+
 
 
 
