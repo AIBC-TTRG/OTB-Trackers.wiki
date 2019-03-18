@@ -1,4 +1,4 @@
-**Authro:** Zhu Chunli 
+**Author:** Zhu Chunli 
 
 **Question:比如别人把一些资料传到 GitHub 上做分类归档，我怎么才能下载单一分类文件夹？**
 
