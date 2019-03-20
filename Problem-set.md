@@ -211,6 +211,36 @@ Conclusion:
 
 ![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/BIT_Matlab/img/issue17.png)
 
+### **Issue18(SRDCF):**
+
+**IndexError:The file '/home/zcl/SRDCFdecon_Matlab/sequences/Couple/groundtruth_rect.txt' could not be opened because: No such file or directory.**
+
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/SRDCFdecon_Matlab/img/issue19.png)
+
+Reason:
+
+     文件的路径出错。
+
+Conclusion:
+
+     修改文件路径，找到video_path，并进行修改。
+
+### **Issue19(SRDCF):**
+
+**IndexError:Invalid MEX-file '/home/zcl/SRDCFdecon_Matlab/mexResize.mexa64':
+/home/zcl/MATLAB2016/R2016/bin/glnxa64/../../sys/os/glnxa64/libstdc++.so.6: version `GLIBCXX_3.4.21' not found(required by /home/zcl/SRDCFdecon_Matlab/mexResize.mexa64).**
+
+Conclusion:
+
+     (1).先在路径Computer/usr/lib下搜索 libstdc++.so.6
+
+     (2).搜索完后就会找到 libstdc++.so.6.21移动到 /home/zcl/MATLAB2016/R2016/sys/os/glnxa64 (也就是matlab安装的路径)
+
+     (3).然后分别执行命令:
+
+         命令1：cd /home/zcl/MATLAB2016/R2016/sys/os/glnxa64/
+
+         命令2：sudo ln -s ./libstdc++.so.6 /home/zcl/MATLAB2016/R2016/sys/os/glnxa64/libstdc++.so.6
 
 
 
