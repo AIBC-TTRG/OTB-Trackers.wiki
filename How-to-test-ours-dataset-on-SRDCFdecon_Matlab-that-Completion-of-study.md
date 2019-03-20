@@ -32,3 +32,5 @@
 `(4).The "test.m" runfile contain the OTB_settings by default.`
 
 `(5).Debug visualization can be turned on or off in the runfiles (e.g. in test.m).`
+
+**That's how the operating system works. Problems encountered during operation in a problem set folder.**
