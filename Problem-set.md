@@ -242,6 +242,43 @@ Conclusion:
 
          命令2：sudo ln -s ./libstdc++.so.6 /home/zcl/MATLAB2016/R2016/sys/os/glnxa64/libstdc++.so.6
 
+### **Issue20(COT):**
+
+**IndexError:Unable to read file '/home/zcl/COT_Matlab/feature_extraction/lookup_tables/imagenet-vgg-m-2048.mat'. No suchfile or directory.**
+
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/COT_Matlab/img/issue20.png)
+
+Reason:
+
+     在'/home/zcl/COT_Matlab/feature_extraction/lookup_tables/imagenet-vgg-m-2048.mat'.这个路径下没有imagenet-vgg-m-2048.mat模型。
+
+Conclusion:
+
+     下载imagenet-vgg-m-2048.mat模型，并放到上面的路径下。
+
+### **Issue21(COT):**
+
+**IndexError:Invalid file identifier. Use fopen to generate a valid file identifier.**
+
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/COT_Matlab/img/issue21.png)
+
+Reason: 
+
+     fprintf函数打开的路径不对。
+
+Conclusion:
+
+     修改finalPath的路径为存储输出结果的路径。
+
+### **Issue22(COT):**
+
+**Question:如何把输出结果的数据显示到命令框上？**
+
+Conclusion:
+
+     找到fprintf函数，然后利用disp打印输出结果数据的变量。运行程序，如果命令框显示的数据与groundtruth_rect.txt的数据一致即完成。
+
+
 
 
 
