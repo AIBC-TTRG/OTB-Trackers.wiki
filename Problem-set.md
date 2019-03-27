@@ -278,6 +278,43 @@ Conclusion:
 
      找到fprintf函数，然后利用disp打印输出结果数据的变量。运行程序，如果命令框显示的数据与groundtruth_rect.txt的数据一致即完成。
 
+### **Issue23(CSK_C++):**
+
+**Question:在路径/home/zcl/CSK_C++ 下如何完成build文件夹的创建？**
+
+Conclusion:
+
+     1.在当前路径/home/zcl/CSK_C++下打开终端，输入命令 mkdir build 然后按回车键即可完成（终端的状态如图）。
+
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/CSK%20_C%2B%2B/img/issue23.png)
+
+     2.输入命令 ls 然后回车键，查看build文件夹。
+
+     3.输入命令 cd build+Tab键，进入文件夹build
+
+     4.输入命令 cmake .. （表示退回上一级的文件夹cmake），且运行cmake命令可以自动生成对应Makefile，从而控制make的编译过程（如图）。
+
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/CSK%20_C%2B%2B/img/issue24.png)
+
+     5.输入命令 ls 可以看到build文件夹里生成的内容（如图）。
+
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/CSK%20_C%2B%2B/img/issue25.png)
+
+     6.此时处于build文件夹下，输入命令 make 对Makefile文件进行编译（如图）。
+
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/CSK%20_C%2B%2B/img/issue26.png)
+
+     7.输入命令 cd bin+Tab键，进入bin文件夹
+
+     8.输入命令 ls 查看bin文件夹下的内容，此时生成一个 csk 文件（如图），到此文件夹 build 的创建完成。
+
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/CSK%20_C%2B%2B/img/issue27.png)
+
+
+
+
+### **Issue24(CSK_C++):**
+
 
 
 
