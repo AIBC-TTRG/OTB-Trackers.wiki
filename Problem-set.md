@@ -334,13 +334,13 @@ Conclusion:
 
 Reason:
 
-存储输入结果的文件打不开，路径出错。
+     存储输入结果的文件打不开，路径出错。
 
 Conclusion:
 
-打开主程序，搜索 open 函数，找到 resultFS.open 的路径，并进行修改。（/home/zcl/CSK_C++/build/bin/sequence/OTB-100/Subway/init_rect.txt）
+     打开主程序，搜索 open 函数，找到 resultFS.open 的路径，并进行修改。（/home/zcl/CSK_C++/build/bin/sequence/OTB-100/Subway/init_rect.txt）
 
-修改完成后运行程序，成功后如图。
+     修改完成后运行程序，成功后如图。
 
 ![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/CSK%20_C%2B%2B/img/issue30.png)
 
