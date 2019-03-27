@@ -310,16 +310,39 @@ Conclusion:
 
 ![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/CSK%20_C%2B%2B/img/issue27.png)
 
-
-
+     9.输入命令 ./csk+Tab键，运行程序。
 
 ### **Issue24(CSK_C++):**
 
+**IndexError:could not open groundtruth file: /home/zcl/Csk_C++/build/bin/sequence/OTB-100//subway/groundtruth_rect_handle2.txt**
 
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/CSK%20_C%2B%2B/img/issue28.png)
 
+Reason:
 
+     groundtruth_rect_handle2.txt 文件的路径出错。
 
+Conclusion:
 
+     在主程序 main.cpp 修改路径 root_path 为 groundtruth_rect_handle2.txt 文件的路径即 /home/zcl/CSK_C++/build/bin/sequence/OTB-100/
+
+### **Issue25(CSK_C++):**
+
+**IndexError: open() error**
+
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/CSK%20_C%2B%2B/img/issue29.png)
+
+Reason:
+
+存储输入结果的文件打不开，路径出错。
+
+Conclusion:
+
+打开主程序，搜索 open 函数，找到 resultFS.open 的路径，并进行修改。（/home/zcl/CSK_C++/build/bin/sequence/OTB-100/Subway/init_rect.txt）
+
+修改完成后运行程序，成功后如图。
+
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/CSK%20_C%2B%2B/img/issue30.png)
 
 
 
