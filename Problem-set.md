@@ -373,6 +373,55 @@ Conclusion:
 
      执行视频图像的路径的命令，把路径改成绝对路径，如：./run_tld -p /home/zcl/OpenTLD_OpenCV3/parameters.yml -s /home/zcl/OpenTLD_OpenCV3/dataset/BlurBody/BlurBody.mp4 -b /home/zcl/OpenTLD_OpenCV3/dataset/BlurBody/init_rect.txt
 
+### **Issue28(Struck_C++):**
 
+**IndexError:could not load config file: config.txt**
+
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/Struck_C%2B%2B/img/issue28.png)
+
+Reason:
+
+     没有找到文件config.txt，路径出错。
+
+Conclusion:
+
+     在src文件里找到主程序 main.cpp,把string configPath的路径改为config.txt的绝对路径。
+
+
+### **Issue29(Struck_C++):**
+
+**IndexError:could not parse sequence frames file**
+
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/Struck_C%2B%2B/img/issue29.png)
+
+Reason:
+
+     无法解析视频帧文件，string framesFilePath的路径出错。
+
+Conclusion:
+
+     在src文件里找到主程序 main.cpp,把string framesFilePath的路径修改，如：把路径改为Woman_image_name.txt的绝对路径。
+
+
+### **Issue30(Struck_C++):**
+
+**IndexError:could not read frame: /home/zcl/Struck_C++/sequences/Woman/img/   1.jpg**
+
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/Struck_C%2B%2B/img/issue30.png)
+
+Reason:
+
+     图片输出的格式不对。
+
+Conclusion:
+
+     在src文件里找到主程序 main.cpp里定义图片格式的位置,打开数据集的文件夹查看图片格式，并修改成对应的格式。
+
+**C语言里的输出格式：**
+
+     1.“\n”表示换行 “%d”表示：按十进制整型数据的实际长度输出（结束之后不换行）。
+     2.“%4d”表示：输出一个十进制整形数据，该数在输出的时候占4位，输出之后继续在后面做其他的两者的区别在于一个换行，一个没有换行。
+     3.“%4d\n”表示：输出一个十进制整型数据，该数在输出的时候占4位，并在输出之后换行。
+     4.“%4d\n”表示：输出一个十进制整型数据，该数在输出的时候占4位，并在输出之后换行。 
 
 
