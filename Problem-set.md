@@ -344,5 +344,35 @@ Conclusion:
 
 ![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/CSK%20_C%2B%2B/img/issue30.png)
 
+### **Issue26(OpenTLD_C++):**
+
+**IndexError:执行cmake时产生Cannot find source file.**
+
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/OpenTLD_OpenCV_C%2B%2B/img/issue26-1.png)
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/OpenTLD_OpenCV_C%2B%2B/img/issue26-2.png)
+
+Reason:
+
+     找不到源文件，头文件链接不成功。
+
+Conclusion:
+
+     根据报错的提示，把每个程序的头文件的路径改成绝对路径，使其链接成功。
+
+### **Issue27(OpenTLD_C++):**
+
+**IndexError:capture device failed to open!**
+
+![](https://github.com/AIBC-TTRG/OTB-Trackers/blob/master/OpenTLD_OpenCV_C%2B%2B/img/issue27.png)
+
+Reason:
+
+     捕获设备失败，找不到视频图像。
+
+Conclusion:
+
+     执行视频图像的路径的命令，把路径改成绝对路径，如：./run_tld -p /home/zcl/OpenTLD_OpenCV3/parameters.yml -s /home/zcl/OpenTLD_OpenCV3/dataset/BlurBody/BlurBody.mp4 -b /home/zcl/OpenTLD_OpenCV3/dataset/BlurBody/init_rect.txt
+
+
 
 
